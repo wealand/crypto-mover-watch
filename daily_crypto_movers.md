@@ -1,34 +1,34 @@
-# Daily Crypto Movers - 2026-11-27
+# Daily Crypto Movers - 2026-11-28
 
 ## Top 3 Gainers (24h)
 ### 1. Bitway (BTW)
-- **Price:** $1.13
-- **Change:** +15.44%
-- **Analysis:** Since "Bitway (btw)" is not a widely recognized cryptocurrency, its reported 15.44% surge most likely reflects general market volatility or speculative trading rather than specific news.
+- **Price:** $1.37
+- **Change:** +25.24%
+- **Analysis:** Lacking specific news, Bitway's 25.24% price surge likely reflects the typical high volatility of cryptocurrency markets.
 
-### 2. Lighter (LIT)
-- **Price:** $2.57
-- **Change:** +5.45%
-- **Analysis:** Lighter (lit)'s 5.45% gain most likely reflects general market volatility and typical speculative trading, as no specific news or major trend is currently driving its price.
+### 2. Sky (SKY)
+- **Price:** $0.05
+- **Change:** +8.34%
+- **Analysis:** The 8.34% increase in Sky's price most likely reflects general cryptocurrency market volatility, as no specific recent news appears to be driving the movement.
 
-### 3. Hyperliquid (HYPE)
-- **Price:** $62.85
-- **Change:** +4.80%
-- **Analysis:** The price movement for Hyperliquid (HYPE) is most likely driven by ongoing market interest and price discovery following its recent native token launch.
+### 3. Mantle (MNT)
+- **Price:** $0.39
+- **Change:** +7.01%
+- **Analysis:** The price increase in Mantle (MNT) is most likely attributed to the recent launch of its Mantle Journey Season 2, designed to boost ecosystem engagement and user activity.
 
 ## Top 3 Losers (24h)
-### 1. Monero (XMR)
-- **Price:** $405.14
-- **Change:** -8.54%
-- **Analysis:** The most likely reason for Monero's price decline is the continued pressure and reduced liquidity following its recent delisting from major exchange Binance.
+### 1. Rain (RAIN)
+- **Price:** $0.00
+- **Change:** -8.11%
+- **Analysis:** The decline in Rain's price most likely reflects general cryptocurrency market volatility, with no specific news reported to explain the movement.
 
-### 2. World Liberty Financial (WLFI)
-- **Price:** $0.04
-- **Change:** -11.29%
-- **Analysis:** The 11.29% decline in World Liberty Financial (wlfi) most likely reflects general cryptocurrency market volatility, as no specific news has been reported for the project.
+### 2. MemeCore (M)
+- **Price:** $0.74
+- **Change:** -12.61%
+- **Analysis:** The 12.61% drop in MemeCore most likely reflects general cryptocurrency market volatility, which often disproportionately impacts meme coins.
 
-### 3. Pearl (PEARL)
-- **Price:** $1.74
-- **Change:** -12.34%
-- **Analysis:** As there's no specific news for Pearl, its price drop most likely reflects general cryptocurrency market volatility.
+### 3. World Liberty Financial (WLFI)
+- **Price:** $0.02
+- **Change:** -54.49%
+- **Analysis:** The significant price drop for World Liberty Financial (wlfi) is most likely due to extreme market volatility and low liquidity, without specific recent news directly explaining such a drastic movement.
 
