@@ -1,34 +1,34 @@
-# Daily Crypto Movers - 2026-11-28
+# Daily Crypto Movers - 2026-11-29
 
 ## Top 3 Gainers (24h)
-### 1. Bitway (BTW)
-- **Price:** $1.37
-- **Change:** +25.24%
-- **Analysis:** Lacking specific news, Bitway's 25.24% price surge likely reflects the typical high volatility of cryptocurrency markets.
-
-### 2. Sky (SKY)
-- **Price:** $0.05
-- **Change:** +8.34%
-- **Analysis:** The 8.34% increase in Sky's price most likely reflects general cryptocurrency market volatility, as no specific recent news appears to be driving the movement.
-
-### 3. Mantle (MNT)
-- **Price:** $0.39
-- **Change:** +7.01%
-- **Analysis:** The price increase in Mantle (MNT) is most likely attributed to the recent launch of its Mantle Journey Season 2, designed to boost ecosystem engagement and user activity.
-
-## Top 3 Losers (24h)
 ### 1. Rain (RAIN)
 - **Price:** $0.00
-- **Change:** -8.11%
-- **Analysis:** The decline in Rain's price most likely reflects general cryptocurrency market volatility, with no specific news reported to explain the movement.
+- **Change:** +60.16%
+- **Analysis:** The significant surge in Rain's price is likely due to increased speculative interest in its decentralized AI and GPU computing offerings, aligning with current market narratives.
 
-### 2. MemeCore (M)
-- **Price:** $0.74
-- **Change:** -12.61%
-- **Analysis:** The 12.61% drop in MemeCore most likely reflects general cryptocurrency market volatility, which often disproportionately impacts meme coins.
+### 2. Lighter (LIT)
+- **Price:** $2.85
+- **Change:** +11.67%
+- **Analysis:** Absent specific project news, Lighter (lit)'s 11.67% gain likely reflects broader positive sentiment and general market volatility within the cryptocurrency space.
 
-### 3. World Liberty Financial (WLFI)
+### 3. Midnight (NIGHT)
+- **Price:** $0.06
+- **Change:** +6.69%
+- **Analysis:** Midnight's 6.69% price increase most likely reflects general market volatility, as no specific news or major catalyst has been reported for the project.
+
+## Top 3 Losers (24h)
+### 1. Venice Token (VVV)
+- **Price:** $25.76
+- **Change:** -3.04%
+- **Analysis:** Absent specific news for Venice Token (vvv), its 3.04% decline most likely reflects broader cryptocurrency market volatility.
+
+### 2. World Liberty Financial (WLFI)
 - **Price:** $0.02
-- **Change:** -54.49%
-- **Analysis:** The significant price drop for World Liberty Financial (wlfi) is most likely due to extreme market volatility and low liquidity, without specific recent news directly explaining such a drastic movement.
+- **Change:** -4.33%
+- **Analysis:** The 4.33% price drop for World Liberty Financial (WLFI) most likely reflects general cryptocurrency market volatility rather than specific project news.
+
+### 3. Sky (SKY)
+- **Price:** $0.05
+- **Change:** -6.38%
+- **Analysis:** The 6.38% drop in Sky (SKY) most likely reflects general cryptocurrency market volatility, with no specific project news directly driving the movement.
 
