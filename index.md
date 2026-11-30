@@ -1,34 +1,34 @@
-# Daily Crypto Movers - 2026-11-29
+# Daily Crypto Movers - 2026-11-30
 
 ## Top 3 Gainers (24h)
-### 1. Rain (RAIN)
-- **Price:** $0.00
-- **Change:** +60.16%
-- **Analysis:** The significant surge in Rain's price is likely due to increased speculative interest in its decentralized AI and GPU computing offerings, aligning with current market narratives.
+### 1. Bitway (BTW)
+- **Price:** $1.79
+- **Change:** +26.82%
+- **Analysis:** Bitway's 26.82% price surge most likely reflects general cryptocurrency market volatility and speculative trading.
 
-### 2. Lighter (LIT)
-- **Price:** $2.85
-- **Change:** +11.67%
-- **Analysis:** Absent specific project news, Lighter (lit)'s 11.67% gain likely reflects broader positive sentiment and general market volatility within the cryptocurrency space.
-
-### 3. Midnight (NIGHT)
-- **Price:** $0.06
-- **Change:** +6.69%
-- **Analysis:** Midnight's 6.69% price increase most likely reflects general market volatility, as no specific news or major catalyst has been reported for the project.
-
-## Top 3 Losers (24h)
-### 1. Venice Token (VVV)
-- **Price:** $25.76
-- **Change:** -3.04%
-- **Analysis:** Absent specific news for Venice Token (vvv), its 3.04% decline most likely reflects broader cryptocurrency market volatility.
-
-### 2. World Liberty Financial (WLFI)
-- **Price:** $0.02
-- **Change:** -4.33%
-- **Analysis:** The 4.33% price drop for World Liberty Financial (WLFI) most likely reflects general cryptocurrency market volatility rather than specific project news.
+### 2. JUST (JST)
+- **Price:** $0.17
+- **Change:** +10.19%
+- **Analysis:** JUST's 10.19% price surge most likely reflects general positive momentum across the broader cryptocurrency market, absent specific token-related news.
 
 ### 3. Sky (SKY)
 - **Price:** $0.05
-- **Change:** -6.38%
-- **Analysis:** The 6.38% drop in Sky (SKY) most likely reflects general cryptocurrency market volatility, with no specific project news directly driving the movement.
+- **Change:** +6.34%
+- **Analysis:** With no specific recent news, Sky's 6.34% gain most likely reflects general cryptocurrency market volatility and sentiment.
+
+## Top 3 Losers (24h)
+### 1. Beldex (BDX)
+- **Price:** $0.06
+- **Change:** -7.74%
+- **Analysis:** The decline in Beldex's price most likely reflects the broader cryptocurrency market's general volatility and current sentiment, often influenced by Bitcoin's performance, rather than specific project news.
+
+### 2. Venice Token (VVV)
+- **Price:** $23.32
+- **Change:** -7.80%
+- **Analysis:** The 7.80% decline in Venice Token (vvv) most likely stems from general market volatility impacting altcoins, as no specific negative news for the token has been reported.
+
+### 3. Rain (RAIN)
+- **Price:** $0.00
+- **Change:** -15.63%
+- **Analysis:** The 15.63% drop in Rain (RAIN) is most likely attributable to general market volatility and profit-taking in the broader cryptocurrency ecosystem, without specific negative news for the project itself.
 
