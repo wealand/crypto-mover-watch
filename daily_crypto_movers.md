@@ -1,34 +1,34 @@
-# Daily Crypto Movers - 2026-11-30
+# Daily Crypto Movers - 2026-12-02
 
 ## Top 3 Gainers (24h)
 ### 1. Bitway (BTW)
-- **Price:** $1.79
-- **Change:** +26.82%
-- **Analysis:** Bitway's 26.82% price surge most likely reflects general cryptocurrency market volatility and speculative trading.
+- **Price:** $2.33
+- **Change:** +7.75%
+- **Analysis:** I do not have access to real-time financial data or live news feeds to determine the specific reason for Bitway's (BTW) recent price movement.
 
-### 2. JUST (JST)
-- **Price:** $0.17
-- **Change:** +10.19%
-- **Analysis:** JUST's 10.19% price surge most likely reflects general positive momentum across the broader cryptocurrency market, absent specific token-related news.
+### 2. Beldex (BDX)
+- **Price:** $0.06
+- **Change:** +7.38%
+- **Analysis:** The recent 7.38% increase in Beldex (BDX) follows general cryptocurrency market volatility rather than any specific, major news event.
 
-### 3. Sky (SKY)
-- **Price:** $0.05
-- **Change:** +6.34%
-- **Analysis:** With no specific recent news, Sky's 6.34% gain most likely reflects general cryptocurrency market volatility and sentiment.
+### 3. XDC Network (XDC)
+- **Price:** $0.03
+- **Change:** +2.01%
+- **Analysis:** The 2.01% increase in the XDC Network (XDC) price follows general market volatility rather than any specific recent news or major announcements.
 
 ## Top 3 Losers (24h)
-### 1. Beldex (BDX)
-- **Price:** $0.06
-- **Change:** -7.74%
-- **Analysis:** The decline in Beldex's price most likely reflects the broader cryptocurrency market's general volatility and current sentiment, often influenced by Bitcoin's performance, rather than specific project news.
-
-### 2. Venice Token (VVV)
-- **Price:** $23.32
-- **Change:** -7.80%
-- **Analysis:** The 7.80% decline in Venice Token (vvv) most likely stems from general market volatility impacting altcoins, as no specific negative news for the token has been reported.
-
-### 3. Rain (RAIN)
+### 1. Pepe (PEPE)
 - **Price:** $0.00
-- **Change:** -15.63%
-- **Analysis:** The 15.63% drop in Rain (RAIN) is most likely attributable to general market volatility and profit-taking in the broader cryptocurrency ecosystem, without specific negative news for the project itself.
+- **Change:** -8.77%
+- **Analysis:** The 8.77% decline in Pepe's price over the past 24 hours follows general market volatility and a broader downward trend affecting major cryptocurrencies.
+
+### 2. Rain (RAIN)
+- **Price:** $0.00
+- **Change:** -13.00%
+- **Analysis:** As there is no specific recent news regarding Rain, this 13.00% price decline follows general cryptocurrency market volatility.
+
+### 3. Pieverse (PIEVERSE)
+- **Price:** $2.86
+- **Change:** -13.43%
+- **Analysis:** As there is no major news or specific catalysts associated with Pieverse, this 13.43% decline in the last 24 hours likely follows general cryptocurrency market volatility.
 
