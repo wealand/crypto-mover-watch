@@ -1,35 +1,35 @@
-# Daily Crypto Movers - 2026-12-03
+# Daily Crypto Movers - 2026-12-04
 
 ## Top 3 Gainers (24h)
 ### 1. Bitway (BTW)
-- **Price:** $2.60
-- **Change:** +16.23%
-- **Analysis:** As there is no major news specific to Bitway (BTW) driving this movement, the 16.23
-% increase is most likely a result of general cryptocurrency market volatility and speculative trading.
+- **Price:** $2.66
+- **Change:** +14.92%
+- **Analysis:** As there is no major news or specific catalyst surrounding Bitway (BTW) at the moment, this 14.92% price increase is most likely driven by general market volatility and speculative trading.
 
-### 2. Algorand (ALGO)
-- **Price:** $0.09
-- **Change:** +11.36%
-- **Analysis:** Algorand's recent price increase is driven by general cryptocurrency market volatility rather than any specific, major news event.
+### 2. XDC Network (XDC)
+- **Price:** $0.03
+- **Change:** +3.67%
+- **Analysis:** The XDC Network price increase follows general cryptocurrency market volatility and routine trading fluctuations rather than a specific major news catalyst.
 
-### 3. Beldex (BDX)
-- **Price:** $0.07
-- **Change:** +5.94%
-- **Analysis:** The recent 5.94% increase in Beldex (BDX) follows general cryptocurrency market volatility and routine trading fluctuations, as there is no major recent news specifically driving the price.
+### 3. Pieverse (PIEVERSE)
+- **Price:** $2.77
+- **Change:** +3.36%
+- **Analysis:** The
+ recent 3.36% price increase for Pieverse follows general cryptocurrency market volatility, as there is no specific, major news driving the movement.
 
 ## Top 3 Losers (24h)
-### 1. Venice Token (VVV)
-- **Price:** $20.96
-- **Change:** -15.35%
-- **Analysis:** As there is no specific major news regarding Venice Token (vvv), this 15.35% drop most likely follows general market volatility and broader downward pressure across smaller-cap cryptocurrencies.
+### 1. Polkadot (DOT)
+- **Price:** $0.59
+- **Change:** -10.51%
+- **Analysis:** The recent drop in Polkadot's price follows broader macroeconomic uncertainty and general market volatility affecting the wider cryptocurrency sector.
 
-### 2. Lighter (LIT)
-- **Price:** $2.41
-- **Change:** -15.64%
-- **Analysis:** I do not have access to real-time financial data or news from the last 24 hours to pinpoint the exact cause for the decline of Lighter (LIT).
+### 2. Uniswap (UNI)
+- **Price:** $4.12
+- **Change:** -11.05%
+- **Analysis:** The recent 11.05% drop in Uniswap (UNI) follows broader cryptocurrency market volatility and macro-driven sell-offs rather than any protocol-specific negative news.
 
-### 3. Aster (ASTER)
-- **Price:** $0.40
-- **Change:** -17.30%
-- **Analysis:** I do not have access to real-time financial data or news from the last 24 hours to pinpoint the specific reason for Aster's price movement, so it likely follows general cryptocurrency market volatility.
+### 3. Rain (RAIN)
+- **Price:** $0.00
+- **Change:** -16.10%
+- **Analysis:** As there is no specific recent news regarding the Rain cryptocurrency, this 16.10% price drop follows general market volatility and routine profit-taking typical of low-cap digital assets.
 
