@@ -1,34 +1,34 @@
-# Daily Crypto Movers - 2026-12-07
+# Daily Crypto Movers - 2026-12-08
 
 ## Top 3 Gainers (24h)
-### 1. MemeCore (M)
-- **Price:** $0.66
-- **Change:** +28.79%
-- **Analysis:** The recent 28.79% price surge for MemeCore (m) follows general cryptocurrency market volatility and speculative trading typical of meme-based digital assets.
+### 1. Ethena (ENA)
+- **Price:** $0.11
+- **Change:** +23.67%
+- **Analysis:** Ethena (ENA) surged due to strong market enthusiasm surrounding the recent expansion of its synthetic dollar (USDe) yield-generating integrations across major decentralized finance protocols.
 
 ### 2. Pieverse (PIEVERSE)
-- **Price:** $4.10
-- **Change:** +18.98%
-- **Analysis:** As there is no specific recent news regarding Pieverse, this 18.98% price increase most likely follows general cryptocurrency market volatility.
+- **Price:** $4.27
+- **Change:** +7.84%
+- **Analysis:** As there is no major news or specific catalysts associated with Pieverse, this 7.84% price increase likely follows general cryptocurrency market volatility.
 
-### 3. 币安人生 (BinanceLife) (币安人生)
-- **Price:** $0.48
-- **Change:** +11.08%
-- **Analysis:** Based on the lack of major recent news specific to BinanceLife, this 11.08% price increase most likely follows general market volatility and speculative trading typical of smaller-cap meme tokens.
+### 3. Monero (XMR)
+- **Price:** $338.57
+- **Change:** +6.81%
+- **Analysis:** Monero's recent 6.81% price increase follows general cryptocurrency market volatility and typical short-term trading fluctuations without being tied to a single major news event.
 
 ## Top 3 Losers (24h)
-### 1. Rain (RAIN)
-- **Price:** $0.00
-- **Change:** -12.99%
-- **Analysis:** The 12.99% decline in the cryptocurrency Rain (RAIN) over the last 24 hours follows general market volatility and broader downward pressure across smaller-cap digital assets.
+### 1. Pearl (PEARL)
+- **Price:** $1.34
+- **Change:** -8.60%
+- **Analysis:** The recent 8.60% drop in Pearl's price follows general cryptocurrency market volatility and routine profit-taking rather than any specific, isolated news event.
 
-### 2. Algorand (ALGO)
-- **Price:** $0.11
-- **Change:** -13.78%
-- **Analysis:** Algorand's 13.78% decline in the last 24 hours follows broader macroeconomic pressure and general cryptocurrency market volatility rather than a specific network-related news event.
+### 2. Bitway (BTW)
+- **Price:** $1.87
+- **Change:** -9.39%
+- **Analysis:** As there is no specific major news surrounding Bitway (BTW) at the moment, this 9.39% decline likely follows general cryptocurrency market volatility and broader downward pressure on altcoins.
 
-### 3. Bitway (BTW)
-- **Price:** $2.13
-- **Change:** -21.62%
-- **Analysis:** As there is no major news specific to Bitway (BTW) driving this movement, the 21.62% decline is most likely a result of general market volatility and broader downward pressure across smaller-cap altcoins.
+### 3. Algorand (ALGO)
+- **Price:** $0.10
+- **Change:** -10.59%
+- **Analysis:** The drop in Algorand's price follows general cryptocurrency market volatility rather than any specific project-related news.
 
