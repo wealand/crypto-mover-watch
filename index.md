@@ -1,34 +1,34 @@
-# Daily Crypto Movers - 2026-12-12
+# Daily Crypto Movers - 2026-12-13
 
 ## Top 3 Gainers (24h)
-### 1. Quant (QNT)
-- **Price:** $123.23
-- **Change:** +7.94%
-- **Analysis:** The recent 7.94% increase in the price of Quant (QNT) follows general cryptocurrency market volatility, as there is no major news-specific catalyst driving the movement today.
+### 1. Pi Network (PI)
+- **Price:** $0.06
+- **Change:** +15.57%
+- **Analysis:** The recent 15.57% price increase for Pi Network follows general market volatility and speculative trading, as the token still lacks an official open mainnet launch and broad exchange listings.
 
-### 2. Lighter (LIT)
-- **Price:** $1.99
-- **Change:** +5.70%
-- **Analysis:** As there is no specific recent news driving this movement, the 5.70% increase in the cryptocurrency Lighter (LIT) likely follows general market volatility.
+### 2. Pieverse (PIEVERSE)
+- **Price:** $4.87
+- **Change:** +11.84%
+- **Analysis:** As there is no significant recent news or specific catalyst associated with Pieverse, this 11.84% price increase most likely follows general market volatility and broader crypto sector fluctuations.
 
-### 3. Figure Heloc (FIGR_HELOC)
-- **Price:** $1.06
-- **Change:** +5.51%
-- **Analysis:** The recent 5.51% price increase for Figure Heloc (figr_heloc) follows general cryptocurrency market volatility, as there is no specific major news driving this movement.
+### 3. Kaspa (KAS)
+- **Price:** $0.02
+- **Change:** +7.90%
+- **Analysis:** Kaspa's recent 7.90% price increase follows general cryptocurrency market volatility rather than any single, specific news catalyst.
 
 ## Top 3 Losers (24h)
-### 1. Pieverse (PIEVERSE)
-- **Price:** $4.35
-- **Change:** -6.20%
-- **Analysis:** The 6.20% drop in Pieverse over the last 24 hours follows general market volatility and typical fluctuations in the broader cryptocurrency sector rather than any specific, project-related news.
+### 1. Quant (QNT)
+- **Price:** $119.15
+- **Change:** -3.53%
+- **Analysis:** The recent 3.53% decline in Quant (QNT) follows general cryptocurrency market volatility rather than any specific project-related news.
 
-### 2. Kaspa (KAS)
-- **Price:** $0.02
-- **Change:** -7.24%
-- **Analysis:** The recent 7.24% drop in Kaspa's price follows general cryptocurrency market volatility and broader downward pressure affecting altcoins.
+### 2. Cronos (CRO)
+- **Price:** $0.03
+- **Change:** -3.59%
+- **Analysis:** The 3.59% decline in Cronos (CRO) follows general market volatility and broader macroeconomic pressures impacting the cryptocurrency sector.
 
-### 3. Algorand (ALGO)
-- **Price:** $0.09
-- **Change:** -9.11%
-- **Analysis:** The recent price decline in Algorand (ALGO) follows general cryptocurrency market volatility, mirroring broader macroeconomic pressures and downward trends across major digital assets.
+### 3. Pearl (PEARL)
+- **Price:** $1.60
+- **Change:** -3.61%
+- **Analysis:** The 3.61% decline in the price of Pearl (PEARL) over the last 24 hours follows general market volatility and standard profit-taking rather than any specific negative news catalysts.
 
