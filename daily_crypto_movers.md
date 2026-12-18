@@ -1,35 +1,34 @@
-# Daily Crypto Movers - 2026-12-17
+# Daily Crypto Movers - 2026-12-18
 
 ## Top 3 Gainers (24h)
-### 1. Worldcoin (WLD)
-- **Price:** $0.22
-- **Change:** +18.00%
-- **Analysis:** Worldcoin's recent 18% price surge is primarily driven by the ongoing rollout of its updated "World ID 3.0" system and increased global user verification adoption through its Orb devices.
+### 1. Sky (SKY)
+- **Price:** $0.05
+- **Change:** +8.63%
+- **Analysis:** The recent price increase of the Sky (SKY) token is primarily driven by general market volatility and broader crypto sector momentum rather than a specific, isolated news event.
 
-### 2. Lighter (LIT)
-- **Price:** $2.44
-- **Change:** +15.59%
-- **Analysis:** I do not have access to real-time financial data or live internet browsing to check current news regarding the cryptocurrency Lighter (LIT).
+### 2. Pump.fun (PUMP)
+- **Price:** $0.00
+- **Change:** +4.32%
+- **Analysis:** The recent 4.32% price increase for Pump.fun (PUMP) follows general cryptocurrency market volatility and fluctuations in memecoin trading volume, rather than a specific major news event.
 
-### 3. Ethena (ENA)
-- **Price:** $0.11
-- **Change:** +14.54%
-- **Analysis:** Ethena (ENA) is up 14.54% following broader bullish momentum across the cryptocurrency market and increased user engagement driven by its high-yield stablecoin (USDe) staking rewards.
+### 3. Venice Token (VVV)
+- **Price:** $27.09
+- **Change:** +4.03%
+- **Analysis:** The 4.03% increase in the Venice Token (vvv) over the last 24 hours follows general cryptocurrency market volatility, as there is no specific major news driving the movement.
 
 ## Top 3 Losers (24h)
-### 1. LEO Token (LEO)
-- **Price:** $9.00
-- **Change:** -4.82%
-- **Analysis:** The LEO Token price decline follows general market volatility and broader downward pressure across the cryptocurrency sector.
+### 1. Injective (INJ)
+- **Price:** $4.74
+- **Change:** -4.33%
+- **Analysis:** The 4.33% decline in Injective (INJ) over the last 24 hours follows general cryptocurrency market volatility rather than any specific protocol-related news.
 
 ### 2. Mantle (MNT)
-- **Price:** $0.20
-- **Change:** -6.34%
-- **Analysis:** The decline in Mantle's (MNT) price follows general market volatility and a broader downward trend affecting major cryptocurrencies.
+- **Price:** $0.19
+- **Change:** -4.80%
+- **Analysis:** The price drop in Mantle (MNT) follows general market volatility and a broader downward trend affecting major cryptocurrencies.
 
-### 3. Pieverse (PIEVERSE)
-- **Price:** $4.02
-- **Change:** -8.67%
-- **Analysis:** The
- 8.67% decline in the price of Pieverse over the last 24 hours follows general market volatility and standard profit-taking after recent price fluctuations, as there is no major news specific to the project.
+### 3. Bitcoin Cash (BCH)
+- **Price:** $172.68
+- **Change:** -5.66%
+- **Analysis:** The recent 5.66% decline in Bitcoin Cash (BCH) follows general cryptocurrency market volatility and broader macroeconomic pressures impacting the digital asset sector.
 
