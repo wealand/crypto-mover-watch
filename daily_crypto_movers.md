@@ -1,34 +1,35 @@
-# Daily Crypto Movers - 2026-12-21
+# Daily Crypto Movers - 2026-12-22
 
 ## Top 3 Gainers (24h)
-### 1. Bitway (BTW)
-- **Price:** $1.61
-- **Change:** +7.87%
-- **Analysis:** As there is no specific recent news or major catalyst driving Bitway (BTW), this 7.87% price increase follows general cryptocurrency market volatility.
-
-### 2. 币安人生 (BinanceLife) (币安人生)
-- **Price:** $0.51
-- **Change:** +4.23%
-- **Analysis:** The 4.23% price increase for the meme token BinanceLife follows general market volatility and speculative trading typical of low-cap cryptocurrencies, as there is no significant news or official association with Binance driving the movement.
-
-### 3. JUST (JST)
-- **Price:** $0.16
-- **Change:** +1.04%
-- **Analysis:** The 1.04% price increase for JUST (JST) follows general cryptocurrency market volatility rather than any specific recent news or major protocol updates.
-
-## Top 3 Losers (24h)
-### 1. LayerZero (ZRO)
-- **Price:** $0.64
-- **Change:** -8.95%
-- **Analysis:** The price drop in LayerZero (ZRO) follows broader cryptocurrency market volatility and profit-taking after its recent token unlock and airdrop distribution events.
+### 1. Canton (CC)
+- **Price:** $0.08
+- **Change:** +8.05%
+- **Analysis:** The recent 8.05% price increase for Canton (CC) follows general cryptocurrency market volatility, as there is no major news or specific catalyst driving the movement today.
 
 ### 2. Algorand (ALGO)
 - **Price:** $0.10
-- **Change:** -10.27%
-- **Analysis:** Algorand's 10.27% price decline in the last 24 hours follows broader macroeconomic pressures and general cryptocurrency market volatility rather than any project-specific negative news.
+- **Change:** +2.85%
+- **Analysis:** Algorand's recent 2.85% price increase follows general cryptocurrency market volatility and routine fluctuations rather than any specific major news event.
 
-### 3. Ondo (ONDO)
-- **Price:** $0.16
-- **Change:** -22.93%
-- **Analysis:** Ondo's 22.93% drop in the last 24 hours follows broader cryptocurrency market volatility and a sector-wide pullback affecting risk-on digital assets.
+### 3. Bitcoin Cash (BCH)
+- **Price:** $176.70
+- **Change:** +1.93%
+- **Analysis:** The recent 1.93% increase in Bitcoin Cash (BCH) follows general market volatility and broader macroeconomic trends affecting the wider cryptocurrency sector.
+
+## Top 3 Losers (24h)
+### 1. Figure Heloc (FIGR_HELOC)
+- **Price:** $1.00
+- **Change:** -6.16%
+- **Analysis:** The recent 6.16% price decline in Figure Heloc (figr_heloc) follows general market volatility and broader downward trends across the cryptocurrency sector, as there is no specific, major news directly impacting the token at this time.
+
+### 2. Lighter (LIT)
+- **Price:** $2.24
+- **Change:** -8.66%
+- **Analysis:** The price drop in Lighter (LIT) follows general market volatility and a lack of significant positive catalysts to sustain upward momentum.
+
+### 3. Bitway (BTW)
+- **Price:** $1.13
+- **Change:** -22.23%
+- **Analysis:** As
+ there is no specific news or major event associated with the obscure cryptocurrency Bitway (BTW), this 22.23% price drop likely follows general market volatility and speculative trading typical of low-cap digital assets.
 
