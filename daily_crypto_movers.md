@@ -1,35 +1,37 @@
-# Daily Crypto Movers - 2026-12-24
+# Daily Crypto Movers - 2026-12-25
 
 ## Top 3 Gainers (24h)
-### 1. Pump.fun (PUMP)
-- **Price:** $0.00
-- **Change:** +20.96%
-- **Analysis:** The
- recent 20.96% price increase of Pump.fun is driven by ongoing speculative trading and high volume surrounding meme coin generation on its platform, combined with broader market volatility in the cryptocurrency sector.
+### 1. Morpho (MORPHO)
+- **Price:** $1.56
+- **Change:** +4.10%
+- **Analysis:** The recent 4.10% increase in Morph
+o's price follows general market volatility and broader crypto sector movements rather than being driven by any specific, major news event.
 
-### 2. Starknet (STRK)
-- **Price:** $0.06
-- **Change:** +13.96%
-- **Analysis:** The recent 13.96% price increase for Starknet (STRK) is primarily driven by general market volatility and a broader recovery across the layer-2 and altcoin sectors.
+### 2. Zcash (ZEC)
+- **Price:** $798.39
+- **Change:** +3.36%
+- **Analysis:** The recent 3.36% price increase in Zcash (ZEC) follows general market volatility and broader macroeconomic trends affecting the wider cryptocurrency sector rather than a single, specific news catalyst.
 
-### 3. Venice Token (VVV)
-- **Price:** $33.66
-- **Change:** +13.11%
-- **Analysis:** As there is no specific recent news driving this movement, the 13.11% increase in Venice Token (vvv) is most likely a result of general cryptocurrency market volatility.
+### 3. Mantle (MNT)
+- **Price:** $0.20
+- **Change:** +2.74%
+- **Analysis:** Mantle (MNT) is up 2.74% in the last 24 hours, primarily following general market volatility and broader crypto sector movements rather than a specific project-related news catalyst.
 
 ## Top 3 Losers (24h)
-### 1. XDC Network (XDC)
-- **Price:** $0.02
-- **Change:** -2.51%
-- **Analysis:** The recent 2.51% decline in the XDC Network follows general market volatility and broader downward pressure across the cryptocurrency sector rather than any network-specific negative news.
+### 1. Arbitrum (ARB)
+- **Price:** $0.11
+- **Change:** -4.07%
+- **Analysis:** Arbitrum's recent 4.07% decline is largely driven by broad macroeconomic uncertainty and ongoing profit-taking across the wider
+ altcoin market, rather than any protocol-specific negative news.
 
-### 2. Rain (RAIN)
-- **Price:** $0.00
-- **Change:** -3.09%
-- **Analysis:** The 3.09% decline in the price of Rain (RAIN) over the last 24 hours appears to follow general cryptocurrency market volatility and routine profit-taking rather than any specific negative news.
+### 2. Algorand (ALGO)
+- **Price:** $0.11
+- **Change:** -4.37%
+- **Analysis:** Algorand's recent 4.37% price decline follows general cryptocurrency market volatility rather than any specific, isolated news event.
 
-### 3. Pearl (PEARL)
-- **Price:** $1.40
-- **Change:** -4.04%
-- **Analysis:** The price drop in the Pearl cryptocurrency follows general market volatility and routine profit-taking amidst ongoing fluctuations in the broader digital asset sector.
+### 3. Ondo (ONDO)
+- **Price:** $0.16
+- **Change:** -5.57%
+- **Analysis:** Ondo's recent price decline follows general market volatility and a broader downward trend affecting
+ the wider cryptocurrency sector.
 
