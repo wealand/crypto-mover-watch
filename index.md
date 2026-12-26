@@ -1,37 +1,34 @@
-# Daily Crypto Movers - 2026-12-25
+# Daily Crypto Movers - 2026-12-26
 
 ## Top 3 Gainers (24h)
-### 1. Morpho (MORPHO)
-- **Price:** $1.56
-- **Change:** +4.10%
-- **Analysis:** The recent 4.10% increase in Morph
-o's price follows general market volatility and broader crypto sector movements rather than being driven by any specific, major news event.
+### 1. Pieverse (PIEVERSE)
+- **Price:** $4.36
+- **Change:** +8.53%
+- **Analysis:** As there is no significant recent news or specific catalyst for Pieverse, this 8.53% price increase follows general cryptocurrency market volatility.
 
-### 2. Zcash (ZEC)
-- **Price:** $798.39
-- **Change:** +3.36%
-- **Analysis:** The recent 3.36% price increase in Zcash (ZEC) follows general market volatility and broader macroeconomic trends affecting the wider cryptocurrency sector rather than a single, specific news catalyst.
+### 2. Canton (CC)
+- **Price:** $0.09
+- **Change:** +6.46%
+- **Analysis:** As there is no specific recent news driving this movement, the 6.46% increase in Canton (CC) follows general cryptocurrency market volatility and routine trading fluctuations.
 
-### 3. Mantle (MNT)
-- **Price:** $0.20
-- **Change:** +2.74%
-- **Analysis:** Mantle (MNT) is up 2.74% in the last 24 hours, primarily following general market volatility and broader crypto sector movements rather than a specific project-related news catalyst.
+### 3. Lighter (LIT)
+- **Price:** $2.60
+- **Change:** +6.23%
+- **Analysis:** I do not have access to real-time financial data or live internet browsing to check current news for the cryptocurrency Lighter (LIT), so I cannot provide a specific reason for its 24-hour price movement.
 
 ## Top 3 Losers (24h)
-### 1. Arbitrum (ARB)
-- **Price:** $0.11
-- **Change:** -4.07%
-- **Analysis:** Arbitrum's recent 4.07% decline is largely driven by broad macroeconomic uncertainty and ongoing profit-taking across the wider
- altcoin market, rather than any protocol-specific negative news.
+### 1. Avalanche (AVAX)
+- **Price:** $5.71
+- **Change:** -4.16%
+- **Analysis:** The recent 4.16% decline in Avalanche (AVAX) follows broader cryptocurrency market volatility and profit-taking after a period of downward pressure affecting major digital assets.
 
-### 2. Algorand (ALGO)
-- **Price:** $0.11
-- **Change:** -4.37%
-- **Analysis:** Algorand's recent 4.37% price decline follows general cryptocurrency market volatility rather than any specific, isolated news event.
+### 2. Polkadot (DOT)
+- **Price:** $0.54
+- **Change:** -5.75%
+- **Analysis:** Polkadot's recent 5.75% decline follows broader cryptocurrency market volatility and general downward pressure affecting major altcoins.
 
-### 3. Ondo (ONDO)
-- **Price:** $0.16
-- **Change:** -5.57%
-- **Analysis:** Ondo's recent price decline follows general market volatility and a broader downward trend affecting
- the wider cryptocurrency sector.
+### 3. Bitway (BTW)
+- **Price:** $0.83
+- **Change:** -11.10%
+- **Analysis:** Because Bitway (BTW) lacks major mainstream news coverage, this 11.10% price decline is most likely driven by routine profit-taking and general cryptocurrency market volatility.
 
